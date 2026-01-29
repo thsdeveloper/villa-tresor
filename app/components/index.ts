@@ -1,0 +1,10 @@
+export { default as Navbar } from "./Navbar";
+export { default as Hero } from "./Hero";
+export { default as Categories } from "./Categories";
+export { default as Modal } from "./Modal";
+export { default as Packages } from "./Packages";
+export { default as TastingForm } from "./TastingForm";
+export { default as Testimonials } from "./Testimonials";
+export { default as Location } from "./Location";
+export { default as Footer } from "./Footer";
+export { default as WhatsAppButton } from "./WhatsAppButton";
